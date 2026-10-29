@@ -82,6 +82,7 @@ rdma_kernel_provider_abi(
   rdma/qedr-abi.h
   rdma/rdma_user_rxe.h
   rdma/siw-abi.h
+  rdma/thunderbolt-abi.h
   rdma/vmw_pvrdma-abi.h
   )
 

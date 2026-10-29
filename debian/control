@@ -103,6 +103,7 @@ Description: User space provider drivers for libibverbs
   - qedr: QLogic QL4xxx RoCE HCAs
   - rxe: A software implementation of the RoCE protocol
   - siw: A software implementation of the iWarp protocol
+  - thunderbolt: A software implementation of RDMA over Thunderbolt/USB4
   - vmw_pvrdma: VMware paravirtual RDMA device
 
 Package: ibverbs-utils

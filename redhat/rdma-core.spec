@@ -207,6 +207,7 @@ Device-specific plug-in ibverbs userspace drivers are included:
 - libqedr: QLogic QL4xxx RoCE HCA
 - librxe: A software implementation of the RoCE protocol
 - libsiw: A software implementation of the iWarp protocol
+- libthunderbolt: A software implementation of RDMA over Thunderbolt/USB4
 - libvmw_pvrdma: VMware paravirtual RDMA device
 
 %package -n libibverbs-utils
@@ -455,6 +456,7 @@ fi
 %{_unitdir}/rdma-ndd.service
 %{_sbindir}/rdma_topo
 %{_mandir}/man7/rxe*
+%{_mandir}/man7/thunderbolt*
 %{_mandir}/man8/rdma-ndd.*
 %license COPYING.*
 

@@ -835,6 +835,8 @@ add_subdirectory(providers/ipathverbs)
 add_subdirectory(providers/rxe)
 add_subdirectory(providers/rxe/man)
 add_subdirectory(providers/siw)
+add_subdirectory(providers/thunderbolt)
+add_subdirectory(providers/thunderbolt/man)
 
 add_subdirectory(libibmad)
 add_subdirectory(libibmad/man)

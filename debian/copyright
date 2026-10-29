@@ -229,6 +229,10 @@ Files: providers/siw/*
 Copyright: 2008-2019, IBM Corporation.
 License: BSD-3-clause or GPL-2
 
+Files: providers/thunderbolt/*
+Copyright: 2026, Intel Corporation.
+License: BSD-3-clause or GPL-2
+
 Files: providers/vmw_pvrdma/*
 Copyright: 2012-2016 VMware, Inc.
 License: BSD-2-clause or GPL-2

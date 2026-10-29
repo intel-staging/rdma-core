@@ -33,5 +33,6 @@ usr/share/doc/rdma-core/tag_matching.md
 usr/share/doc/rdma-core/udev.md
 usr/share/man/man5/iwpmd.conf.5
 usr/share/man/man7/rxe.7
+usr/share/man/man7/thunderbolt.7
 usr/share/man/man8/iwpmd.8
 usr/share/man/man8/rdma-ndd.8

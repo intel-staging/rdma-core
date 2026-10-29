@@ -31,6 +31,7 @@ is included:
  - qedr.ko
  - rdma_rxe.ko
  - siw.ko
+ - thunderbolt_rdma.ko
  - vmw_pvrdma.ko
 
 Additional service daemons are provided for:

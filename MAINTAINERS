@@ -186,6 +186,12 @@ M:	Nicolas Morey-Chaisemartin <nmorey@suse.com>
 S:	Supported
 F:	suse/
 
+THUNDERBOLT USERSPACE PROVIDER (for thunderbolt_rdma.ko)
+M:	Gil Fine <gil.fine@linux.intel.com>
+M:	Mika Westerberg <westeri@kernel.org>
+S:	Supported
+F:	providers/thunderbolt/
+
 VMWARE PVRDMA USERSPACE PROVIDER (for vmw_pvrdma.ko)
 M:	Adit Ranadive <aditr@vmware.com>
 L:	pv-drivers@vmware.com
