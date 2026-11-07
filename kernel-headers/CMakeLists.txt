@@ -26,6 +26,7 @@ publish_internal_headers(rdma
   rdma/rdma_user_rxe.h
   rdma/rvt-abi.h
   rdma/siw-abi.h
+  rdma/thunderbolt-abi.h
   rdma/vmw_pvrdma-abi.h
   )
 
