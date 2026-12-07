@@ -185,6 +185,25 @@ static struct ibv_mr *tb_reg_mr(struct ibv_pd *pd, void *addr, size_t length,
 	return &vmr->ibv_mr;
 }
 
+static struct ibv_mr *tb_reg_dmabuf_mr(struct ibv_pd *pd, uint64_t offset,
+				       size_t length, uint64_t iova, int fd,
+				       int access)
+{
+	struct verbs_mr *vmr;
+
+	vmr = calloc(1, sizeof(*vmr));
+	if (!vmr)
+		return NULL;
+
+	if (ibv_cmd_reg_dmabuf_mr(pd, offset, length, iova, fd, access, vmr,
+				  NULL)) {
+		free(vmr);
+		return NULL;
+	}
+
+	return &vmr->ibv_mr;
+}
+
 static int tb_dereg_mr(struct verbs_mr *vmr)
 {
 	int ret;
@@ -831,6 +850,7 @@ static const struct verbs_context_ops tb_context_ops = {
 	.alloc_pd = tb_alloc_pd,
 	.dealloc_pd = tb_free_pd,
 	.reg_mr = tb_reg_mr,
+	.reg_dmabuf_mr = tb_reg_dmabuf_mr,
 	.dereg_mr = tb_dereg_mr,
 	.create_cq = tb_create_cq,
 	.create_cq_ex = tb_create_cq_ex,
